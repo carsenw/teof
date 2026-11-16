@@ -1,4 +1,277 @@
 {
+    "shapes": {
+        "square": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "squareBump": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 6], "y": [-1, 2]},
+            {"x": [1, 6], "y": [-1, 6]},
+            {"x": [1, 2], "y": [-1, 6]},
+            {"x": [1, 2], "y": [1, 6]},
+            {"x": [1, 6], "y": [1, 6]},
+            {"x": [1, 6], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "squareDivots": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [-1, 6], "y": [-1, 2]},
+            {"x": [-1, 6], "y": [-3, 8]},
+            {"x": [1, 6], "y": [-3, 8]},
+            {"x": [1, 6], "y": [-1, 2]},
+
+            {"x": [1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 6]},
+            {"x": [3, 8], "y": [-1, 6]},
+            {"x": [3, 8], "y": [1, 6]},
+            {"x": [1, 2], "y": [1, 6]},
+
+            {"x": [1, 2], "y": [1, 2]},
+            {"x": [1, 6], "y": [1, 2]},
+            {"x": [1, 6], "y": [3, 8]},
+            {"x": [-1, 6], "y": [3, 8]},
+            {"x": [-1, 6], "y": [1, 2]},
+
+            {"x": [-1, 2], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 6]},
+            {"x": [-3, 8], "y": [1, 6]},
+            {"x": [-3, 8], "y": [-1, 6]},
+            {"x": [-1, 2], "y": [-1, 6]}
+        ],
+        "triangle": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "hexagon": [
+            {"x": [-1, 4], "y": [-1, 2]},
+            {"x": [1, 4], "y": [-1, 2]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [1, 4], "y": [1, 2]},
+            {"x": [-1, 4], "y": [1, 2]},
+            {"x": [-1, 2], "y": [0, 1]}
+        ],
+        "pentagonHomeObtuse": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [3, 8], "y": [-1, 2]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [3, 8], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "triangleTripleRow": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 3]},
+            {"x": [-1, 2], "y": [-1, 6]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [-1, 2], "y": [1, 6]},
+            {"x": [1, 2], "y": [1, 3]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "diagonalSquareHollow": [
+            {"x": [0, 1], "y": [-1, 2]},
+            
+            {"x": [0, 1], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [0, 1]},
+            {"x": [0, 1], "y": [3, 10]},
+            {"x": [3, 10], "y": [0, 1]},
+            {"x": [0, 1], "y": [-3, 10]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 2], "y": [0, 1]}
+        ],
+        "diagonalRectangleLong": [
+            {"x": [-2, 5], "y": [-1, 2]},
+            {"x": [1, 2], "y": [2, 5]},
+            {"x": [2, 5], "y": [1, 2]},
+            {"x": [-1, 2], "y": [-2, 5]}
+        ],
+        "octagonCompressed": [
+            {"x": [-3, 8], "y": [-1, 2]},
+            {"x": [3, 8], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 6]},
+            {"x": [1, 2], "y": [1, 6]},
+            {"x": [3, 8], "y": [1, 2]},
+            {"x": [-3, 8], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 6]},
+            {"x": [-1, 2], "y": [-1, 6]}
+        ],
+        "boss0": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 2]},
+
+            {"x": [3, 10], "y": [-3, 10]},
+            {"x": [1, 10], "y": [-3, 10]},
+            {"x": [1, 10], "y": [-1, 10]},
+            {"x": [3, 10], "y": [-1, 10]},
+            {"x": [3, 10], "y": [-3, 20]},
+            {"x": [2, 10], "y": [-3, 20]},
+            {"x": [2, 10], "y": [-5, 20]},
+            {"x": [3, 10], "y": [-5, 20]},
+            {"x": [3, 10], "y": [-3, 10]},
+
+            {"x": [1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [1, 2]},
+
+            {"x": [3, 10], "y": [3, 10]},
+            {"x": [3, 10], "y": [5, 20]},
+            {"x": [2, 10], "y": [5, 20]},
+            {"x": [2, 10], "y": [3, 20]},
+            {"x": [3, 10], "y": [3, 20]},
+            {"x": [3, 10], "y": [1, 10]},
+            {"x": [1, 10], "y": [1, 10]},
+            {"x": [1, 10], "y": [3, 10]},
+            {"x": [3, 10], "y": [3, 10]},
+
+            {"x": [1, 2], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "boss1": [
+            {"x": [-1, 4], "y": [-1, 4]},
+
+            {"x": [-1, 8], "y": [-1, 8]},
+            {"x": [-1, 4], "y": [0, 1]},
+            {"x": [-1, 8], "y": [1, 8]},
+            {"x": [0, 1], "y": [1, 8]},
+            {"x": [-1, 8], "y": [0, 1]},
+            {"x": [0, 1], "y": [-1, 8]},
+            {"x": [-1, 8], "y": [-1, 8]},
+
+            {"x": [-1, 4], "y": [-1, 4]},
+            {"x": [1, 4], "y": [-1, 4]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [1, 4], "y": [1, 4]},
+
+            {"x": [1, 8], "y": [1, 8]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [1, 8], "y": [-1, 8]},
+            {"x": [0, 1], "y": [-1, 8]},
+            {"x": [1, 8], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 8]},
+            {"x": [1, 8], "y": [1, 8]},
+
+            {"x": [1, 4], "y": [1, 4]},
+            {"x": [-1, 4], "y": [1, 4]},
+            {"x": [-1, 2], "y": [0, 1]}
+        ],
+        "boss2A": [
+            {"x": [-1, 4], "y": [-1, 2]},
+
+            {"x": [-3, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [3, 10]},
+            {"x": [-1, 10], "y": [3, 10]},
+            {"x": [-2, 10], "y": [0, 1]},
+            {"x": [-1, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [-3, 10]},
+
+            {"x": [-1, 4], "y": [-1, 2]},
+            {"x": [1, 4], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 4]},
+            {"x": [1, 2], "y": [1, 4]},
+            {"x": [1, 4], "y": [1, 2]},
+            {"x": [-1, 4], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 4]},
+            {"x": [-1, 2], "y": [-1, 4]}
+        ],
+        "boss2B": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            
+            {"x": [-3, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [3, 10]},
+            {"x": [-1, 10], "y": [3, 10]},
+            {"x": [-2, 10], "y": [0, 1]},
+            {"x": [-1, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [-3, 10]},
+            
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 2]},
+            
+            {"x": [1, 10], "y": [-3, 10]},
+            {"x": [1, 10], "y": [3, 10]},
+            {"x": [3, 10], "y": [0, 1]},
+            {"x": [1, 10], "y": [-3, 10]},
+            
+            {"x": [1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "boss2C": [
+            {"x": [-1, 4], "y": [-1, 2]},
+
+            {"x": [-3, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [3, 10]},
+            {"x": [-1, 10], "y": [3, 10]},
+            {"x": [-2, 10], "y": [0, 1]},
+            {"x": [-1, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [-3, 10]},
+
+            {"x": [-1, 4], "y": [-1, 2]},
+            {"x": [1, 4], "y": [-1, 2]},
+
+            {"x": [3, 10], "y": [-1, 10]},
+            {"x": [1, 10], "y": [-1, 10]},
+            {"x": [1, 10], "y": [1, 10]},
+            {"x": [1, 10], "y": [1, 10]},
+            {"x": [3, 10], "y": [1, 10]},
+            {"x": [3, 10], "y": [-1, 10]},
+
+            {"x": [1, 4], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 4]},
+            {"x": [1, 2], "y": [1, 4]},
+            {"x": [1, 4], "y": [1, 2]},
+            {"x": [-1, 4], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 4]},
+            {"x": [-1, 2], "y": [-1, 4]}
+        ],
+        "boss2D": [
+            {"x": [-1, 2], "y": [-1, 2]},
+            
+            {"x": [-3, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [3, 10]},
+            {"x": [-1, 10], "y": [3, 10]},
+            {"x": [-2, 10], "y": [0, 1]},
+            {"x": [-1, 10], "y": [-3, 10]},
+            {"x": [-3, 10], "y": [-3, 10]},
+            
+            {"x": [-1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [-1, 2]},
+            
+            {"x": [3, 10], "y": [-3, 10]},
+            {"x": [1, 10], "y": [-2, 10]},
+            {"x": [3, 10], "y": [-1, 10]},
+            {"x": [1, 10], "y": [0, 1]},
+            {"x": [3, 10], "y": [1, 10]},
+            {"x": [1, 10], "y": [2, 10]},
+            {"x": [3, 10], "y": [3, 10]},
+            {"x": [3, 10], "y": [-3, 10]},
+            
+            {"x": [1, 2], "y": [-1, 2]},
+            {"x": [1, 2], "y": [1, 2]},
+            {"x": [-1, 2], "y": [1, 2]}
+        ],
+        "boss3": [
+            {"x": [-1, 14], "y": [-1, 2]},
+            {"x": [1, 14], "y": [-1, 2]},
+            {"x": [4, 14], "y": [-6, 14]},
+            {"x": [6, 14], "y": [-4, 14]},
+            {"x": [1, 2], "y": [-1, 14]},
+            {"x": [1, 2], "y": [1, 14]},
+            {"x": [6, 14], "y": [4, 14]},
+            {"x": [4, 14], "y": [6, 14]},
+            {"x": [1, 14], "y": [1, 2]},
+            {"x": [-1, 14], "y": [1, 2]},
+            {"x": [-4, 14], "y": [6, 14]},
+            {"x": [-6, 14], "y": [4, 14]},
+            {"x": [-1, 2], "y": [1, 14]},
+            {"x": [-1, 2], "y": [-1, 14]},
+            {"x": [-6, 14], "y": [-4, 14]},
+            {"x": [-4, 14], "y": [-6, 14]}
+        ]
+    },
     "info": [
         {"showState": "", "focus": "view", "changeVariable": "", "x": 0, "xChange": 0, "y": 0, "yChange": 0, "width": 0, "widthChange": 0, "height": 0, "heightChange": 0, "rectColor": {"h": 0, "s": 0, "b": 100, "a": 1}, "textString": "", "textVariable": "", "textPaddingScale": 0.5, "textColor": {"h": 0, "s": 0, "b": 0, "a": 1}, "buttonAction": "", "hoverColor": {"h": 0, "s": 0, "b": 75, "a": 1}},
         
@@ -1963,7 +2236,7 @@
                     ],
                 "attackSequences": {
                     "boss": [
-                        {"startBeat": 0, "moveBeats": 16, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "start", "xStart": 0, "yStart": 0, "wStart": 100, "hStart": 100, "angleStart": 0, "offsetXStart": 250, "offsetAngleStart": -90, "xMove": 0, "yMove": 1000, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 0, "moveBeats": 16, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "boss3", "withCapsule": "start", "xStart": 0, "yStart": 0, "wStart": 100, "hStart": 100, "angleStart": 0, "offsetXStart": 250, "offsetAngleStart": -90, "xMove": 0, "yMove": 1000, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
                         {"startBeat": 16, "warnBeats": 0, "withCapsule": "move", "yMove": 0, "offsetAngleMove": 90},
                         {"startBeat": 32, "offsetAngleStart": 0, "offsetAngleMove": 0},
                         {"startBeat": 48, "offsetAngleMove": -90}
@@ -1988,8 +2261,36 @@
                         {"offsetAngleStart": 292.5},
                         {"offsetAngleStart": 337.5}
                     ],
-                    "growingCircle": [
-                        {"startBeat": 0, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": 0, "yStart": 0, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                    "growingCirclesA1": [
+                        {"startBeat": 0, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": 70, "yStart": 240, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 4, "warnBeats": 0, "xStart": -320, "yStart": 340, "wMove": 100, "hMove": 100},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 8, "warnBeats": 0, "xStart": -320, "yStart": 690, "wMove": 100, "hMove": 100},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0}
+                    ],
+                    "growingCirclesA2": [
+                        {"startBeat": 12, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": -660, "yStart": 520, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0}
+                    ],
+                    "growingCirclesB1": [
+                        {"startBeat": 0, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": -240, "yStart": -70, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 4, "warnBeats": 0, "xStart": -340, "yStart": 320, "wMove": 100, "hMove": 100},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 8, "warnBeats": 0, "xStart": -690, "yStart": 320, "wMove": 100, "hMove": 100},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0}
+                    ],
+                    "growingCirclesB2": [
+                        {"startBeat": 12, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": -520, "yStart": 660, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0}
+                    ],
+                    "growingCirclesC1": [
+                        {"startBeat": 0, "moveBeats": 4, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "circle", "withCapsule": "none", "xStart": -70, "yStart": 240, "wStart": 50, "hStart": 50, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 100, "hMove": 100, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 4, "warnBeats": 0, "xStart": 320, "yStart": 340, "wMove": 100, "hMove": 100},
+                        {"warnBeats": 4, "wMove": 0, "hMove": 0},
+                        {"startBeat": 8, "warnBeats": 0, "xStart": 320, "yStart": 690, "wMove": 100, "hMove": 100},
                         {"warnBeats": 4, "wMove": 0, "hMove": 0}
                     ],
                     "shapePhraseA": [
@@ -2066,10 +2367,8 @@
                     {"sequence": "circleRingB", "startBeat": 26, "xStart": 208, "yStart": -139},
                     {"sequence": "circleRingA", "startBeat": 28, "xStart": 231, "yStart": -96},
                     {"sequence": "circleRingB", "startBeat": 30, "xStart": 245, "yStart": -49},
-                    {"sequence": "growingCircle", "startBeat": 16, "xStart": 70, "yStart": 1240},
-                    {"sequence": "growingCircle", "startBeat": 20, "xStart": -320, "yStart": 1340},
-                    {"sequence": "growingCircle", "startBeat": 24, "xStart": -320, "yStart": 1690},
-                    {"sequence": "growingCircle", "startBeat": 28, "xStart": -660, "yStart": 1520},
+                    {"sequence": "growingCirclesA1", "startBeat": 16, "xStart": 0, "yStart": 1000},
+                    {"sequence": "growingCirclesA2", "startBeat": 16, "xStart": 0, "yStart": 1000},
 
                     {"sequence": "shapePhraseA", "startBeat": 32, "xStart": -660, "yStart": 1660},
                     {"sequence": "circleRingA", "startBeat": 32, "xStart": 250},
@@ -2081,16 +2380,30 @@
                     {"sequence": "circleRingB", "startBeat": 52, "xStart": 231, "yStart": -96},
                     {"sequence": "circleRingA", "startBeat": 56, "xStart": 177, "yStart": -177},
                     {"sequence": "circleRingB", "startBeat": 60, "xStart": 96, "yStart": -231},
-                    {"sequence": "growingCircle", "startBeat": 48, "xStart": -1900, "yStart": 1590},
-                    {"sequence": "growingCircle", "startBeat": 52, "xStart": -2000, "yStart": 1980},
-                    {"sequence": "growingCircle", "startBeat": 56, "xStart": -2350, "yStart": 1980},
-                    {"sequence": "growingCircle", "startBeat": 60, "xStart": -2180, "yStart": 2320},
+                    {"sequence": "growingCirclesB1", "startBeat": 48, "xStart": -1660, "yStart": 1660},
+                    {"sequence": "growingCirclesB2", "startBeat": 48, "xStart": -1660, "yStart": 1660},
                     
                     {"sequence": "shapePhraseB", "startBeat": 64, "xStart": -2320, "yStart": 2320},
 
+                    {"sequence": "growingCirclesC1", "startBeat": 80, "xStart": -2320, "yStart": 3320},
+
+                    {"sequence": "growingCirclesA1", "startBeat": 112, "xStart": -1660, "yStart": 4980},
+                    {"sequence": "growingCirclesA2", "startBeat": 112, "xStart": -1660, "yStart": 4980},
+
                     {"sequence": "shapePhraseA", "startBeat": 128, "xStart": -2320, "yStart": 5640},
 
-                    {"sequence": "shapePhraseA", "startBeat": 256, "xStart": -3980, "yStart": 11620}
+                    {"sequence": "growingCirclesB1", "startBeat": 144, "xStart": -3320, "yStart": 5640},
+
+                    {"sequence": "growingCirclesC1", "startBeat": 208, "xStart": -3980, "yStart": 9300},
+
+                    {"sequence": "growingCirclesA1", "startBeat": 240, "xStart": -3320, "yStart": 10960},
+                    {"sequence": "growingCirclesA2", "startBeat": 240, "xStart": -3320, "yStart": 10960},
+
+                    {"sequence": "shapePhraseA", "startBeat": 256, "xStart": -3980, "yStart": 11620},
+
+                    {"sequence": "growingCirclesB1", "startBeat": 272, "xStart": -4980, "yStart": 11620},
+
+                    {"sequence": "growingCirclesA1", "startBeat": 304, "xStart": -5640, "yStart": 13280}
                 ]
             },
             {

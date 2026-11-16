@@ -17,19 +17,20 @@ The player will be able to explore a main world area, and play levels from porta
         - [ ] Smooth player following view?
     - World features
         - [x] Walls
-        - [ ] Gates (opened with level points)
-    - [x] World areas
-        - [ ] Obstacles
-            - [ ] Rewinding on player collision
-            - [ ] Hit counter, failing, and checkpoints?
-        - [ ] Other elements?
-        - [x] Level portals
-            - [x] Best score
-            - [x] Song info
-            - [ ] Level icons?
-            - [ ] Portal entering animation?
-        - [x] Ambient music
-        - [x] Area backgrounds
+        - [ ] World elements
+            - [ ] Gates (opened with level points)
+            - [ ] Other elements?
+        - [x] World areas
+            - [ ] Obstacles
+                - [ ] Rewinding on player collision
+                - [ ] Hit counter, failing, and checkpoints?
+            - [x] Level portals
+                - [x] Best score
+                - [x] Song info
+                - [ ] Level icons?
+                - [ ] Portal entering animation?
+            - [x] Ambient music
+            - [x] Area backgrounds
     - [x] Level completions/points count
     - [x] Background
 - Levels

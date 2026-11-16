@@ -29,268 +29,13 @@ const STATES = {
   level: "level",
 };
 
-// Shapes
-const SHAPES = {
-  "square": [
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: -1/2},
-    {x: 1/2, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ],
-  "squareBump": [
-    {x: -1/2, y: -1/2},
-    {x: 1/6, y: -1/2},
-    {x: 1/6, y: -1/6},
-    {x: 1/2, y: -1/6},
-    {x: 1/2, y: 1/6},
-    {x: 1/6, y: 1/6},
-    {x: 1/6, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ],
-  "squareDivots": [
-    {x: -1/2, y: -1/2},
-    {x: -1/6, y: -1/2},
-    {x: -1/6, y: -3/8},
-    {x: 1/6, y: -3/8},
-    {x: 1/6, y: -1/2},
-
-    {x: 1/2, y: -1/2},
-    {x: 1/2, y: -1/6},
-    {x: 3/8, y: -1/6},
-    {x: 3/8, y: 1/6},
-    {x: 1/2, y: 1/6},
-
-    {x: 1/2, y: 1/2},
-    {x: 1/6, y: 1/2},
-    {x: 1/6, y: 3/8},
-    {x: -1/6, y: 3/8},
-    {x: -1/6, y: 1/2},
-
-    {x: -1/2, y: 1/2},
-    {x: -1/2, y: 1/6},
-    {x: -3/8, y: 1/6},
-    {x: -3/8, y: -1/6},
-    {x: -1/2, y: -1/6},
-  ],
-  "triangle": [
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: 0},
-    {x: -1/2, y: 1/2},
-  ],
-  "hexagon": [
-    {x: -1/4, y: -1/2},
-    {x: 1/4, y: -1/2},
-    {x: 1/2, y: 0},
-    {x: 1/4, y: 1/2},
-    {x: -1/4, y: 1/2},
-    {x: -1/2, y: 0},
-  ],
-  "pentagonHomeObtuse": [
-    {x: -1/2, y: -1/2},
-    {x: 3/8, y: -1/2},
-    {x: 1/2, y: 0},
-    {x: 3/8, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ],
-  "triangleTripleRow": [
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: -1/3},
-    {x: -1/2, y: -1/6},
-    {x: 1/2, y: 0},
-    {x: -1/2, y: 1/6},
-    {x: 1/2, y: 1/3},
-    {x: -1/2, y: 1/2},
-  ],
-  "diagonalSquareHollow": [
-    {x: 0, y: -1/2},
-    
-    {x: 0, y: -3/10},
-    {x: -3/10, y: 0},
-    {x: 0, y: 3/10},
-    {x: 3/10, y: 0},
-    {x: 0, y: -3/10},
-
-    {x: 0, y: -1/2},
-    {x: 1/2, y: 0},
-    {x: 0, y: 1/2},
-    {x: -1/2, y: 0},
-  ],
-  "diagonalRectangleLong": [
-    {x: -2/5, y: -1/2},
-    {x: 1/2, y: 2/5},
-    {x: 2/5, y: 1/2},
-    {x: -1/2, y: -2/5},
-  ],
-  "octagonCompressed": [
-    {x: -3/8, y: -1/2},
-    {x: 3/8, y: -1/2},
-    {x: 1/2, y: -1/6},
-    {x: 1/2, y: 1/6},
-    {x: 3/8, y: 1/2},
-    {x: -3/8, y: 1/2},
-    {x: -1/2, y: 1/6},
-    {x: -1/2, y: -1/6},
-  ],
-  "boss0": [
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: -1/2},
-
-    {x: 3/10, y: -3/10},
-    {x: 1/10, y: -3/10},
-    {x: 1/10, y: -1/10},
-    {x: 3/10, y: -1/10},
-    {x: 3/10, y: -3/20},
-    {x: 2/10, y: -3/20},
-    {x: 2/10, y: -5/20},
-    {x: 3/10, y: -5/20},
-    {x: 3/10, y: -3/10},
-
-    {x: 1/2, y: -1/2},
-    {x: 1/2, y: 1/2},
-
-    {x: 3/10, y: 3/10},
-    {x: 3/10, y: 5/20},
-    {x: 2/10, y: 5/20},
-    {x: 2/10, y: 3/20},
-    {x: 3/10, y: 3/20},
-    {x: 3/10, y: 1/10},
-    {x: 1/10, y: 1/10},
-    {x: 1/10, y: 3/10},
-    {x: 3/10, y: 3/10},
-
-    {x: 1/2, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ],
-  "boss1": [
-    {x: -1/4, y: -1/4},
-
-    {x: -1/8, y: -1/8},
-    {x: -1/4, y: 0},
-    {x: -1/8, y: 1/8},
-    {x: 0, y: 1/8},
-    {x: -1/8, y: 0},
-    {x: 0, y: -1/8},
-    {x: -1/8, y: -1/8},
-
-    {x: -1/4, y: -1/4},
-    {x: 1/4, y: -1/4},
-    {x: 1/2, y: 0},
-    {x: 1/4, y: 1/4},
-
-    {x: 1/8, y: 1/8},
-    {x: 1/4, y: 0},
-    {x: 1/8, y: -1/8},
-    {x: 0, y: -1/8},
-    {x: 1/8, y: 0},
-    {x: 0, y: 1/8},
-    {x: 1/8, y: 1/8},
-
-    {x: 1/4, y: 1/4},
-    {x: -1/4, y: 1/4},
-    {x: -1/2, y: 0},
-  ],
-  "boss2A": [
-    {x: -1/4, y: -1/2},
-
-    {x: -3/10, y: -3/10},
-    {x: -3/10, y: 3/10},
-    {x: -1/10, y: 3/10},
-    {x: -2/10, y: 0},
-    {x: -1/10, y: -3/10},
-    {x: -3/10, y: -3/10},
-
-    {x: -1/4, y: -1/2},
-    {x: 1/4, y: -1/2},
-    {x: 1/2, y: -1/4},
-    {x: 1/2, y: 1/4},
-    {x: 1/4, y: 1/2},
-    {x: -1/4, y: 1/2},
-    {x: -1/2, y: 1/4},
-    {x: -1/2, y: -1/4},
-  ],
-  "boss2B": [
-    {x: -1/2, y: -1/2},
-    
-    {x: -3/10, y: -3/10},
-    {x: -3/10, y: 3/10},
-    {x: -1/10, y: 3/10},
-    {x: -2/10, y: 0},
-    {x: -1/10, y: -3/10},
-    {x: -3/10, y: -3/10},
-    
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: -1/2},
-    
-    {x: 1/10, y: -3/10},
-    {x: 1/10, y: 3/10},
-    {x: 3/10, y: 0},
-    {x: 1/10, y: -3/10},
-    
-    {x: 1/2, y: -1/2},
-    {x: 1/2, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ],
-  "boss2C": [
-    {x: -1/4, y: -1/2},
-
-    {x: -3/10, y: -3/10},
-    {x: -3/10, y: 3/10},
-    {x: -1/10, y: 3/10},
-    {x: -2/10, y: 0},
-    {x: -1/10, y: -3/10},
-    {x: -3/10, y: -3/10},
-
-    {x: -1/4, y: -1/2},
-    {x: 1/4, y: -1/2},
-
-    {x: 3/10, y: -1/10},
-    {x: 1/10, y: -1/10},
-    {x: 1/10, y: 1/10},
-    {x: 1/10, y: 1/10},
-    {x: 3/10, y: 1/10},
-    {x: 3/10, y: -1/10},
-
-    {x: 1/4, y: -1/2},
-    {x: 1/2, y: -1/4},
-    {x: 1/2, y: 1/4},
-    {x: 1/4, y: 1/2},
-    {x: -1/4, y: 1/2},
-    {x: -1/2, y: 1/4},
-    {x: -1/2, y: -1/4},
-  ],
-  "boss2D": [
-    {x: -1/2, y: -1/2},
-    
-    {x: -3/10, y: -3/10},
-    {x: -3/10, y: 3/10},
-    {x: -1/10, y: 3/10},
-    {x: -2/10, y: 0},
-    {x: -1/10, y: -3/10},
-    {x: -3/10, y: -3/10},
-    
-    {x: -1/2, y: -1/2},
-    {x: 1/2, y: -1/2},
-    
-    {x: 3/10, y: -3/10},
-    {x: 1/10, y: -2/10},
-    {x: 3/10, y: -1/10},
-    {x: 1/10, y: 0},
-    {x: 3/10, y: 1/10},
-    {x: 1/10, y: 2/10},
-    {x: 3/10, y: 3/10},
-    {x: 3/10, y: -3/10},
-    
-    {x: 1/2, y: -1/2},
-    {x: 1/2, y: 1/2},
-    {x: -1/2, y: 1/2},
-  ]
-};
-
 //////// Data variables for the game's levels and world ////////
 
 let gameData;
 
 let gameMusic = {};
+
+let allShapes = {};
 
 let gameInfo = [];
 
@@ -368,6 +113,19 @@ function setup() {
   });
 
   // Set up game data
+
+  // Shapes
+  for (let shapeName of Object.keys(gameData.shapes)) {
+    let shape = structuredClone(gameData.shapes[shapeName]);
+
+    let newShape = [];
+    for (let cornerIndex = 0; cornerIndex < shape.length; cornerIndex += 1) {
+      let corner = shape[cornerIndex];
+      newShape.push({x: corner.x[0] / corner.x[1], y: corner.y[0] / corner.y[1]});
+    }
+
+    allShapes[shapeName] = newShape;
+  }
 
   // Level data
   let levelData = structuredClone(gameData.levels);
@@ -910,7 +668,7 @@ function drawBackground() {
       } else {
         scale(backdrop.size);
         beginShape();
-        for (let corner of SHAPES[backdrop.shape]) {
+        for (let corner of allShapes[backdrop.shape]) {
           vertex(corner.x, corner.y);
         }
         endShape(CLOSE);
@@ -1534,7 +1292,7 @@ class Obstacle {
         if (this.data.shape === "circle") {
           collision = collideRectCircle(player.x - player.size/2, player.y - player.size/2, player.size, player.size, this.x + this.offsetX * cos(this.offsetAngle), this.y + this.offsetX * sin(this.offsetAngle), this.width);
         } else {
-          let polygon = structuredClone(SHAPES[this.data.shape]);
+          let polygon = structuredClone(allShapes[this.data.shape]);
           for (let corner of polygon) {
             let scaledX = corner.x * this.width;
             let scaledY = corner.y * this.height;
@@ -1591,7 +1349,7 @@ class Obstacle {
       } else {
         scale(this.width, this.height);
         beginShape();
-        for (let corner of SHAPES[this.data.shape]) {
+        for (let corner of allShapes[this.data.shape]) {
           vertex(corner.x, corner.y);
         }
         endShape(CLOSE);
