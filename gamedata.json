@@ -639,13 +639,7 @@
                     {"timeBeat": 24, "x": 600},
 
                     {"timeBeat": 32, "x": 800, "capsuleW": 250, "capsuleH": 250},
-                    {"timeBeat": 36, "x": 900, "bdSize": 30},
-                    {"timeBeat": 40, "x": 1000},
-                    {"timeBeat": 44, "x": 1100, "bdSize": 40},
-                    {"timeBeat": 48, "x": 1200},
-                    {"timeBeat": 52, "x": 1300, "bdSize": 30},
-                    {"timeBeat": 56, "x": 1400},
-                    {"timeBeat": 60, "x": 1500, "bdSize": 40},
+                    {"timeBeat": 60, "x": 1500},
 
                     {"timeBeat": 64, "x": 1600, "capsuleW": 200, "capsuleH": 200, "bdSize": 60, "bdColorBack": {"s": 75, "b": 15}, "bdColorFront": {"s": 100, "b": 15}, "viewSize": 900},
                     {"timeBeat": 68, "y": 200, "bdAngle": 90},
@@ -2183,7 +2177,7 @@
                 "details": {"name": "Artificial Dust Machine", "minorKey": "E", "tempo": 124, "colorH": 43},
                 "capsulePath": [
                         {"timeBeat": 0, "x": 0, "y": 0, "capsuleW": 360, "capsuleH": 180, "bdShape": "square", "bdSpacing": 50, "bdSize": 25, "bdAngle": 0, "bdColorBack": {"s": 0, "b": 0}, "bdColorFront": {"s": 0, "b": 0}, "viewSize": 800},
-                        {"timeBeat": 4, "y": 250, "bdColorFront": {"s": 100, "b": 10}, "bdColorBack": {"s": 100, "b": 5}},
+                        {"timeBeat": 4, "y": 250, "bdColorFront": {"s": 75, "b": 10}, "bdColorBack": {"s": 75, "b": 5}},
                         {"timeBeat": 16, "y": 1000},
                         {"timeBeat": 20, "x": -70, "y": 1240, "capsuleW": 315, "capsuleH": 225},
                         {"timeBeat": 24, "x": -220, "y": 1440, "capsuleW": 270, "capsuleH": 270},
@@ -2451,7 +2445,19 @@
             {
                 "details": {"name": "Dry Swamp", "minorKey": "C♯", "tempo": 108, "colorH": 15},
                 "capsulePath": [
-                        {"timeBeat": 0, "x": 0, "y": 0, "capsuleW": 200, "capsuleH": 200, "bdShape": "square", "bdSpacing": 0, "bdSize": 0, "bdAngle": 0, "bdColorBack": {"s": 0, "b": 0}, "bdColorFront": {"s": 0, "b": 0}, "viewSize": 800},
+                        {"timeBeat": 0, "x": 0, "y": 0, "capsuleW": 320, "capsuleH": 320, "bdShape": "square", "bdSpacing": 120, "bdSize": 0, "bdAngle": 45, "bdColorBack": {"s": 0, "b": 0}, "bdColorFront": {"s": 100, "b": 20}, "viewSize": 800},
+                        {"timeBeat": 8, "y": 320, "bdSize": 170, "bdColorBack": {"s": 100, "b": 10}},
+                        {"timeBeat": 16, "y": 640, "bdSize": 0},
+                        {"timeBeat": 24, "y": 960, "bdSize": 170},
+                        {"timeBeat": 32, "y": 1280, "bdSize": 85},
+                        {"timeBeat": 60, "y": 2400},
+
+                        {"timeBeat": 64, "y": 2560, "capsuleW": 160, "capsuleH": 160},
+                        {"timeBeat": 124, "x": -4800},
+
+                        {"timeBeat": 128, "x": -5120, "capsuleW": 320, "capsuleH": 320},
+                        {"timeBeat": 160, "y": 1280},
+
                         {"timeBeat": 256}
                     ],
                 "attackSequences": {
