@@ -44,6 +44,7 @@ The player will be able to explore a main world area, and play levels from porta
             - [x] View size animation
             - [ ] Additional screen animations?
             - [ ] Tempo changes
+            - [ ] Player and/or camera frame of reference?
             - [ ] Different capsule shapes?
         - [x] Obstacles
             - [x] Basic movement

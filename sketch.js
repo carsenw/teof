@@ -572,6 +572,18 @@ function movePlayer() {
     if (gameState === STATES.level) {
       // Keep the player in the capsule
       let currentCapsule = levelState.capsule;
+
+      //// Experimental
+      if (gameSettings.experiment1) {
+        if (currentCapsule.px !== undefined && currentCapsule.py !== undefined) {
+          player.x += currentCapsule.x - currentCapsule.px;
+          player.y += currentCapsule.y - currentCapsule.py;
+        }
+
+        currentCapsule.px = currentCapsule.x;
+        currentCapsule.py = currentCapsule.y;
+      }
+      ////
         
       player.x = constrain(player.x, currentCapsule.x - (currentCapsule.width/2 - player.size/2), currentCapsule.x + (currentCapsule.width/2 - player.size/2));
       player.y = constrain(player.y, currentCapsule.y - (currentCapsule.height/2 - player.size/2), currentCapsule.y + (currentCapsule.height/2 - player.size/2));
@@ -602,6 +614,13 @@ function updateView() {
   } else if (gameState === STATES.level) {
     view.x = levelState.capsule.x;
     view.y = levelState.capsule.y;
+
+    //// Experimental
+    if (gameSettings.experiment2) {
+      view.x = player.x;
+      view.y = player.y;
+    }
+    ////
   }
 }
 
@@ -1016,6 +1035,12 @@ class Info {
         let textVariable;
         if (this.data.textVariable === "settingMusicVolume") {
           textVariable = gameSettings.musicVolume;
+          
+        } else if (this.data.textVariable === "settingExperiment1") {
+          textVariable = gameSettings.experiment1;
+
+        } else if (this.data.textVariable === "settingExperiment2") {
+          textVariable = gameSettings.experiment2;
 
         } else if (this.data.textVariable === "totalLevelScores") {
           let scoreCount = 0;
@@ -1126,6 +1151,12 @@ class Info {
 
         } else if (action === "settingMusicVolumeDown") {
           gameSettings.musicVolume = constrain(round((gameSettings.musicVolume - 0.1) * 10) / 10, 0, 1);
+
+        } else if (action === "settingExperiment1Toggle") {
+          gameSettings.experiment1 = !gameSettings.experiment1;
+
+        } else if (action === "settingExperiment2Toggle") {
+          gameSettings.experiment2 = !gameSettings.experiment2;
 
         } else if (action === "exitWorld") {
           pendGameState(STATES.title);

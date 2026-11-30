@@ -100,6 +100,12 @@
             {"x": [-1, 2], "y": [1, 6]},
             {"x": [-1, 2], "y": [-1, 6]}
         ],
+        "diamond": [
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 2], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 2], "y": [0, 1]}
+        ],
         "boss0": [
             {"x": [-1, 2], "y": [-1, 2]},
             {"x": [1, 2], "y": [-1, 2]},
@@ -270,6 +276,26 @@
             {"x": [-1, 2], "y": [-1, 14]},
             {"x": [-6, 14], "y": [-4, 14]},
             {"x": [-4, 14], "y": [-6, 14]}
+        ],
+        "boss6BaseA": [
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [-3, 32], "y": [-1, 4]},
+            {"x": [-3, 32], "y": [-1, 8]},
+            {"x": [-1, 32], "y": [-1, 8]},
+            {"x": [-3, 32], "y": [-1, 4]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [3, 32], "y": [-1, 4]},
+            {"x": [1, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-1, 4]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 4], "y": [0, 1]}
         ]
     },
     "info": [
@@ -346,6 +372,11 @@
         {"showState": "all", "changeVariable": "pausedScreen1", "x": 0.15, "y": -0.15, "widthChange": 0.1, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textVariable": "settingMusicVolume", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}},
         {"showState": "all", "changeVariable": "pausedScreen1", "x": 0.25, "y": -0.15, "widthChange": 0.1, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "+", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}, "buttonAction": "settingMusicVolumeUp", "hoverColor": {"h": 0, "s": 0, "b": 50, "a": 0.5}},
         {"showState": "all", "changeVariable": "pausedScreen1", "x": 0.05, "y": -0.15, "widthChange": 0.1, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "-", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}, "buttonAction": "settingMusicVolumeDown", "hoverColor": {"h": 0, "s": 0, "b": 50, "a": 0.5}},
+
+        {"showState": "all", "changeVariable": "pausedScreen1", "x": -0.1, "y": 0.15, "widthChange": 0.4, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "(Experiment) Move with level capsule", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}},
+        {"showState": "all", "changeVariable": "pausedScreen1", "x": 0.2, "y": 0.15, "widthChange": 0.2, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textVariable": "settingExperiment1", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}, "buttonAction": "settingExperiment1Toggle", "hoverColor": {"h": 0, "s": 0, "b": 50, "a": 0.5}},
+        {"showState": "all", "changeVariable": "pausedScreen1", "x": -0.1, "y": 0.3, "widthChange": 0.4, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "(Experiment) Level follow player", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}},
+        {"showState": "all", "changeVariable": "pausedScreen1", "x": 0.2, "y": 0.3, "widthChange": 0.2, "heightChange": 0.1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textVariable": "settingExperiment2", "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}, "buttonAction": "settingExperiment2Toggle", "hoverColor": {"h": 0, "s": 0, "b": 50, "a": 0.5}},
 
         {"showState": "all", "changeVariable": "pausedScreen2", "y": -0.3, "widthChange": 1, "heightChange": 1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "Controls", "textPaddingScale": 0.75, "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}},
         {"showState": "all", "changeVariable": "pausedScreen2", "widthChange": 1, "heightChange": 1, "rectColor": {"h": 0, "s": 0, "b": 0, "a": 0}, "textString": "Move: Arrow keys or WASD\n\nSlow move: Space or Shift\n\nPause: P or Escape", "textPaddingScale": 0.5, "textColor": {"h": 0, "s": 0, "b": 80, "a": 1}},
@@ -619,8 +650,8 @@
         "backdrop": {"shape": "circle", "spacing": 100, "size": 50, "angle": 0, "colorBack": {"s": 0, "b": 0}, "colorFront": {"s": 0, "b": 5}},
         "startPlayer": {"x": 0, "y": 0, "size": 10, "speed": 5, "color": {"h": 0, "s": 0, "b": 100}},
         "view": {"x": 0, "y": 0, "size": 800},
-        "startGameTime": {"gameMillis": 0, "time": 0, "timeOffset": 0, "paused": false, "pausedPending": false, "pauseStartTime": 0, "pauseScreen": 0, "pauseScreensAmount": 3, "rewinding": false, "rewindPending": false, "rewindStartTime": 0, "rewindStartGameTime": 0, "rewindWaitDuration": 1000, "rewindTimeAmount": 5000, "rewindCooldownDuration": 2000, "rewindSpeed": 4},
-        "startGameSettings": {"musicVolume": 1},
+        "startGameTime": {"gameMillis": 0, "time": 0, "timeOffset": 0, "paused": false, "pausedPending": false, "pauseStartTime": 0, "pauseScreen": 0, "pauseScreensAmount": 3, "rewinding": false, "rewindPending": false, "rewindStartTime": 0, "rewindStartGameTime": 0, "rewindWaitDuration": 1000, "rewindTimeAmount": 8000, "rewindCooldownDuration": 3000, "rewindSpeed": 4},
+        "startGameSettings": {"musicVolume": 1, "experiment1": false, "experiment2": false},
         "startTransition": {"duration": 1000, "color": {"h": 0, "s": 0, "b": 0}, "active": false, "switchTime": 0}
     },
     "levels": {
@@ -2445,28 +2476,108 @@
             {
                 "details": {"name": "Dry Swamp", "minorKey": "C♯", "tempo": 108, "colorH": 15},
                 "capsulePath": [
-                        {"timeBeat": 0, "x": 0, "y": 0, "capsuleW": 320, "capsuleH": 320, "bdShape": "square", "bdSpacing": 120, "bdSize": 0, "bdAngle": 45, "bdColorBack": {"s": 0, "b": 0}, "bdColorFront": {"s": 100, "b": 20}, "viewSize": 800},
+                        {"timeBeat": 0, "x": 0, "y": 0, "capsuleW": 400, "capsuleH": 400, "bdShape": "square", "bdSpacing": 120, "bdSize": 0, "bdAngle": 45, "bdColorBack": {"s": 0, "b": 0}, "bdColorFront": {"s": 100, "b": 20}, "viewSize": 800},
                         {"timeBeat": 8, "y": 320, "bdSize": 170, "bdColorBack": {"s": 100, "b": 10}},
                         {"timeBeat": 16, "y": 640, "bdSize": 0},
                         {"timeBeat": 24, "y": 960, "bdSize": 170},
                         {"timeBeat": 32, "y": 1280, "bdSize": 85},
                         {"timeBeat": 60, "y": 2400},
 
-                        {"timeBeat": 64, "y": 2560, "capsuleW": 160, "capsuleH": 160},
+                        {"timeBeat": 64, "y": 2560, "capsuleW": 200, "capsuleH": 200},
                         {"timeBeat": 124, "x": -4800},
 
-                        {"timeBeat": 128, "x": -5120, "capsuleW": 320, "capsuleH": 320},
+                        {"timeBeat": 128, "x": -5120, "capsuleW": 400, "capsuleH": 400},
                         {"timeBeat": 160, "y": 1280},
 
                         {"timeBeat": 256}
                     ],
                 "attackSequences": {
-                    "name": [
-                        {"startBeat": 0, "moveBeats": 0, "warnBeats": 0, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "none", "xStart": 0, "yStart": 0, "wStart": 0, "hStart": 0, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0}
+                    "boss": [
+                        {"startBeat": 0, "moveBeats": 1, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "boss6BaseA", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 200, "hStart": 200, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 300, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 1, "moveBeats": 2, "warnBeats": 0, "yStart": 300, "yMove": -600},
+                        {"startBeat": 3, "yStart": -300, "yMove": 600},
+                        {"startBeat": 5, "yStart": 300, "yMove": -600},
+                        {"startBeat": 7, "yStart": -300, "yMove": 600},
+                        {"startBeat": 9, "yStart": 300, "yMove": -600},
+                        {"startBeat": 11, "yStart": -300, "yMove": 600},
+                        {"startBeat": 13, "yStart": 300, "yMove": -600},
+                        {"startBeat": 15, "yStart": -300, "yMove": 600},
+                        {"startBeat": 17, "yStart": 300, "yMove": -600},
+                        {"startBeat": 19, "yStart": -300, "yMove": 600},
+                        {"startBeat": 21, "yStart": 300, "yMove": -600},
+                        {"startBeat": 23, "yStart": -300, "yMove": 600},
+                        {"startBeat": 25, "yStart": 300, "yMove": -600},
+                        {"startBeat": 27, "yStart": -300, "yMove": 600},
+                        {"startBeat": 29, "yStart": 300, "yMove": -600},
+                        {"startBeat": 31, "moveBeats": 1, "yStart": -300, "yMove": 300}
+                    ],
+                    "alternatingScatter": [
+                        {"startBeat": 0, "moveBeats": 2, "warnBeats": 0, "fadeBeats": 2, "color": {"s": 90, "b": 90}, "shape": "diamond", "withCapsule": "start", "xStart": 0, "yStart": 0, "wStart": 30, "hStart": 15, "angleStart": 0, "offsetXStart": 50, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 200, "offsetAngleMove": 0},
+                        {"startBeat": 0.25, "yStart": 75, "offsetAngleStart": 180},
+                        {"startBeat": 0.5, "yStart": 150, "offsetAngleStart": 0},
+                        {"startBeat": 0.75, "yStart": 225, "offsetAngleStart": 180},
+                        {"startBeat": 1, "yStart": 300, "offsetAngleStart": 0},
+                        {"startBeat": 1.25, "yStart": 225, "offsetAngleStart": 180},
+                        {"startBeat": 1.5, "yStart": 150, "offsetAngleStart": 0},
+                        {"startBeat": 1.75, "yStart": 75, "offsetAngleStart": 180},
+                        {"startBeat": 2, "yStart": 0, "offsetAngleStart": 0},
+                        {"startBeat": 2.25, "yStart": -75, "offsetAngleStart": 180},
+                        {"startBeat": 2.5, "yStart": -150, "offsetAngleStart": 0},
+                        {"startBeat": 2.75, "yStart": -225, "offsetAngleStart": 180},
+                        {"startBeat": 3, "yStart": -300, "offsetAngleStart": 0},
+                        {"startBeat": 3.25, "yStart": -225, "offsetAngleStart": 180},
+                        {"startBeat": 3.5, "yStart": -150, "offsetAngleStart": 0},
+                        {"startBeat": 3.75, "yStart": -75, "offsetAngleStart": 180}
+                    ],
+                    "helixColumn": [
+                        {"startBeat": 2, "moveBeats": 1.5, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 300, "wStart": 50, "hStart": 20, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 2.0625, "moveBeats": 0.5, "warnBeats": 1, "yStart": 250, "wStart": 40},
+                        {"startBeat": 2.125, "yStart": 200, "wStart": 20},
+                        {"startBeat": 2.1875, "yStart": 150, "wStart": 40},
+                        {"startBeat": 2.25, "yStart": 100, "wStart": 50},
+                        {"startBeat": 2.3125, "yStart": 50, "wStart": 40},
+                        {"startBeat": 2.375, "yStart": 0, "wStart": 20},
+                        {"startBeat": 2.4375, "yStart": -50, "wStart": 40},
+                        {"startBeat": 2.5, "yStart": -100, "wStart": 50},
+                        {"startBeat": 2.5625, "yStart": -150, "wStart": 40},
+                        {"startBeat": 2.625, "yStart": -200, "wStart": 20},
+                        {"startBeat": 2.6875, "yStart": -250, "wStart": 40},
+                        {"startBeat": 2.75, "yStart": -300, "wStart": 50},
+                        {"startBeat": 2.8125, "yStart": -350, "wStart": 40},
+                        {"startBeat": 2.875, "yStart": -400, "wStart": 20},
+                        {"startBeat": 2.9375, "yStart": -450, "wStart": 40},
+
+                        {"startBeat": 3.0625, "yStart": 250, "wStart": 40},
+                        {"startBeat": 3.125, "yStart": 200, "wStart": 20},
+                        {"startBeat": 3.1875, "yStart": 150, "wStart": 40},
+                        {"startBeat": 3.25, "yStart": 100, "wStart": 50},
+                        {"startBeat": 3.3125, "yStart": 50, "wStart": 40},
+                        {"startBeat": 3.375, "yStart": 0, "wStart": 20},
+                        {"startBeat": 3.4375, "yStart": -50, "wStart": 40},
+                        {"startBeat": 3.5, "yStart": -100, "wStart": 50},
+                        {"startBeat": 3.5625, "yStart": -150, "wStart": 40},
+                        {"startBeat": 3.625, "yStart": -200, "wStart": 20},
+                        {"startBeat": 3.6875, "yStart": -250, "wStart": 40},
+                        {"startBeat": 3.75, "yStart": -300, "wStart": 50},
+                        {"startBeat": 3.8125, "yStart": -350, "wStart": 40},
+                        {"startBeat": 3.875, "yStart": -400, "wStart": 20},
+                        {"startBeat": 3.9375, "yStart": -450, "wStart": 40}
                     ]
                 },
                 "attackProgram": [
-                    {"sequence": "name", "startBeat": 0}
+                    {"sequence": "boss", "startBeat": 0},
+                    {"sequence": "alternatingScatter", "startBeat": 0},
+                    {"sequence": "alternatingScatter", "startBeat": 4},
+                    {"sequence": "alternatingScatter", "startBeat": 8},
+                    {"sequence": "alternatingScatter", "startBeat": 12},
+                    {"sequence": "alternatingScatter", "startBeat": 16},
+                    {"sequence": "alternatingScatter", "startBeat": 20},
+                    {"sequence": "alternatingScatter", "startBeat": 24},
+                    {"sequence": "alternatingScatter", "startBeat": 28},
+                    {"sequence": "helixColumn", "startBeat": 16, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 20, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 24, "xStart": 175},
+                    {"sequence": "helixColumn", "startBeat": 28, "xStart": -100}
                 ]
             },
             {
