@@ -296,6 +296,101 @@
             {"x": [1, 4], "y": [0, 1]},
             {"x": [0, 1], "y": [1, 2]},
             {"x": [-1, 4], "y": [0, 1]}
+        ],
+        "boss6BaseB": [
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [-3, 32], "y": [-1, 4]},
+            {"x": [-3, 32], "y": [-1, 8]},
+            {"x": [-1, 32], "y": [-1, 8]},
+            {"x": [-3, 32], "y": [-1, 4]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [3, 32], "y": [-3, 16]},
+            {"x": [1, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-3, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 4], "y": [0, 1]}
+        ],
+        "boss6BaseC": [
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [-3, 32], "y": [-3, 16]},
+            {"x": [-3, 32], "y": [-1, 8]},
+            {"x": [-1, 32], "y": [-1, 8]},
+            {"x": [-3, 32], "y": [-3, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [3, 32], "y": [-5, 16]},
+            {"x": [1, 32], "y": [-3, 16]},
+            {"x": [3, 32], "y": [-3, 16]},
+            {"x": [3, 32], "y": [-5, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 4], "y": [0, 1]}
+        ],
+        "boss6BaseD": [
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [-3, 32], "y": [-5, 16]},
+            {"x": [-3, 32], "y": [-3, 16]},
+            {"x": [-1, 32], "y": [-3, 16]},
+            {"x": [-3, 32], "y": [-5, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [3, 32], "y": [-1, 4]},
+            {"x": [1, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-1, 8]},
+            {"x": [3, 32], "y": [-1, 4]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 4], "y": [0, 1]}
+        ],
+        "boss6BaseE": [
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [-5, 32], "y": [-3, 16]},
+            {"x": [-5, 32], "y": [-1, 8]},
+            {"x": [-1, 32], "y": [-1, 8]},
+            {"x": [-5, 32], "y": [-3, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+
+            {"x": [5, 32], "y": [-3, 16]},
+            {"x": [1, 32], "y": [-1, 8]},
+            {"x": [5, 32], "y": [-1, 8]},
+            {"x": [5, 32], "y": [-3, 16]},
+
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]},
+            {"x": [0, 1], "y": [1, 2]},
+            {"x": [-1, 4], "y": [0, 1]}
+        ],
+        "boss6PartA": [
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 8], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]}
+        ],
+        "boss6PartB": [
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [1, 4], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]}
+        ],
+        "boss6PartC": [
+            {"x": [0, 1], "y": [-1, 2]},
+            {"x": [3, 8], "y": [-1, 2]},
+            {"x": [1, 4], "y": [0, 1]}
         ]
     },
     "info": [
@@ -2480,10 +2575,17 @@
                         {"timeBeat": 8, "y": 320, "bdSize": 170, "bdColorBack": {"s": 100, "b": 10}},
                         {"timeBeat": 16, "y": 640, "bdSize": 0},
                         {"timeBeat": 24, "y": 960, "bdSize": 170},
-                        {"timeBeat": 32, "y": 1280, "bdSize": 85},
-                        {"timeBeat": 60, "y": 2400},
+                        {"timeBeat": 28, "y": 1120, "bdSize": 85},
+                        {"timeBeat": 29, "y": 1160, "bdSize": 0},
+                        {"timeBeat": 32, "y": 1280},
+                        {"timeBeat": 40, "y": 1600, "bdSize": 170},
+                        {"timeBeat": 48, "y": 1920, "bdSize": 0},
+                        {"timeBeat": 56, "y": 2240, "bdSize": 170},
+                        {"timeBeat": 60, "y": 2400, "bdSize": 85},
+                        {"timeBeat": 61, "y": 2440, "bdSize": 0},
 
-                        {"timeBeat": 64, "y": 2560, "capsuleW": 200, "capsuleH": 200},
+                        {"timeBeat": 64, "y": 2560},
+                        {"timeBeat": 68, "x": -320, "capsuleW": 300, "capsuleH": 300},
                         {"timeBeat": 124, "x": -4800},
 
                         {"timeBeat": 128, "x": -5120, "capsuleW": 400, "capsuleH": 400},
@@ -2509,7 +2611,34 @@
                         {"startBeat": 25, "yStart": 300, "yMove": -600},
                         {"startBeat": 27, "yStart": -300, "yMove": 600},
                         {"startBeat": 29, "yStart": 300, "yMove": -600},
-                        {"startBeat": 31, "moveBeats": 1, "yStart": -300, "yMove": 300}
+                        {"startBeat": 31, "yStart": -300, "yMove": 600},
+                        {"startBeat": 33, "yStart": 300, "yMove": -600},
+                        {"startBeat": 35, "yStart": -300, "yMove": 600},
+                        {"startBeat": 37, "yStart": 300, "yMove": -600},
+                        {"startBeat": 39, "yStart": -300, "yMove": 600},
+                        {"startBeat": 41, "yStart": 300, "yMove": -600},
+                        {"startBeat": 43, "yStart": -300, "yMove": 600},
+                        {"startBeat": 45, "yStart": 300, "yMove": -600},
+                        {"startBeat": 47, "yStart": -300, "yMove": 600},
+                        {"startBeat": 49, "yStart": 300, "yMove": -600},
+                        {"startBeat": 51, "yStart": -300, "yMove": 600},
+                        {"startBeat": 53, "yStart": 300, "yMove": -600},
+                        {"startBeat": 55, "yStart": -300, "yMove": 600},
+                        {"startBeat": 57, "yStart": 300, "yMove": -600},
+                        {"startBeat": 59, "yStart": -300, "yMove": 600},
+                        {"startBeat": 61, "yStart": 300, "yMove": -600},
+                        {"startBeat": 63, "moveBeats": 1, "yStart": -300, "yMove": 300},
+
+                        {"startBeat": 64, "moveBeats": 1, "yStart": 0, "yMove": 0},
+                        {"startBeat": 65, "shape": "boss6BaseB"},
+                        {"shape": "boss6PartA"},
+                        {"startBeat": 66, "shape": "boss6BaseC"},
+                        {"shape": "boss6PartA"},
+                        {"startBeat": 67, "shape": "boss6BaseD"},
+                        {"shape": "boss6PartB"},
+                        {"startBeat": 68, "moveBeats": 4, "shape": "boss6BaseE"},
+                        {"shape": "boss6PartC"},
+                        {"startBeat": 72, "moveBeats": 4, "shape": "boss6BaseA"}
                     ],
                     "alternatingScatter": [
                         {"startBeat": 0, "moveBeats": 2, "warnBeats": 0, "fadeBeats": 2, "color": {"s": 90, "b": 90}, "shape": "diamond", "withCapsule": "start", "xStart": 0, "yStart": 0, "wStart": 30, "hStart": 15, "angleStart": 0, "offsetXStart": 50, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 200, "offsetAngleMove": 0},
@@ -2530,38 +2659,50 @@
                         {"startBeat": 3.75, "yStart": -75, "offsetAngleStart": 180}
                     ],
                     "helixColumn": [
-                        {"startBeat": 2, "moveBeats": 1.5, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 300, "wStart": 50, "hStart": 20, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
-                        {"startBeat": 2.0625, "moveBeats": 0.5, "warnBeats": 1, "yStart": 250, "wStart": 40},
-                        {"startBeat": 2.125, "yStart": 200, "wStart": 20},
-                        {"startBeat": 2.1875, "yStart": 150, "wStart": 40},
-                        {"startBeat": 2.25, "yStart": 100, "wStart": 50},
-                        {"startBeat": 2.3125, "yStart": 50, "wStart": 40},
-                        {"startBeat": 2.375, "yStart": 0, "wStart": 20},
-                        {"startBeat": 2.4375, "yStart": -50, "wStart": 40},
-                        {"startBeat": 2.5, "yStart": -100, "wStart": 50},
-                        {"startBeat": 2.5625, "yStart": -150, "wStart": 40},
-                        {"startBeat": 2.625, "yStart": -200, "wStart": 20},
-                        {"startBeat": 2.6875, "yStart": -250, "wStart": 40},
-                        {"startBeat": 2.75, "yStart": -300, "wStart": 50},
-                        {"startBeat": 2.8125, "yStart": -350, "wStart": 40},
-                        {"startBeat": 2.875, "yStart": -400, "wStart": 20},
-                        {"startBeat": 2.9375, "yStart": -450, "wStart": 40},
+                        {"startBeat": 0, "moveBeats": 1.5, "warnBeats": 4, "fadeBeats": 0, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 300, "wStart": 50, "hStart": 20, "angleStart": 0, "offsetXStart": 0, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 0.0625, "moveBeats": 0.5, "warnBeats": 1, "yStart": 250, "wStart": 40},
+                        {"startBeat": 0.125, "yStart": 200, "wStart": 20},
+                        {"startBeat": 0.1875, "yStart": 150, "wStart": 40},
+                        {"startBeat": 0.25, "yStart": 100, "wStart": 50},
+                        {"startBeat": 0.3125, "yStart": 50, "wStart": 40},
+                        {"startBeat": 0.375, "yStart": 0, "wStart": 20},
+                        {"startBeat": 0.4375, "yStart": -50, "wStart": 40},
+                        {"startBeat": 0.5, "yStart": -100, "wStart": 50},
+                        {"startBeat": 0.5625, "yStart": -150, "wStart": 40},
+                        {"startBeat": 0.625, "yStart": -200, "wStart": 20},
+                        {"startBeat": 0.6875, "yStart": -250, "wStart": 40},
+                        {"startBeat": 0.75, "yStart": -300, "wStart": 50},
+                        {"startBeat": 0.8125, "yStart": -350, "wStart": 40},
+                        {"startBeat": 0.875, "yStart": -400, "wStart": 20},
+                        {"startBeat": 0.9375, "yStart": -450, "wStart": 40},
 
-                        {"startBeat": 3.0625, "yStart": 250, "wStart": 40},
-                        {"startBeat": 3.125, "yStart": 200, "wStart": 20},
-                        {"startBeat": 3.1875, "yStart": 150, "wStart": 40},
-                        {"startBeat": 3.25, "yStart": 100, "wStart": 50},
-                        {"startBeat": 3.3125, "yStart": 50, "wStart": 40},
-                        {"startBeat": 3.375, "yStart": 0, "wStart": 20},
-                        {"startBeat": 3.4375, "yStart": -50, "wStart": 40},
-                        {"startBeat": 3.5, "yStart": -100, "wStart": 50},
-                        {"startBeat": 3.5625, "yStart": -150, "wStart": 40},
-                        {"startBeat": 3.625, "yStart": -200, "wStart": 20},
-                        {"startBeat": 3.6875, "yStart": -250, "wStart": 40},
-                        {"startBeat": 3.75, "yStart": -300, "wStart": 50},
-                        {"startBeat": 3.8125, "yStart": -350, "wStart": 40},
-                        {"startBeat": 3.875, "yStart": -400, "wStart": 20},
-                        {"startBeat": 3.9375, "yStart": -450, "wStart": 40}
+                        {"startBeat": 1.0625, "yStart": 250, "wStart": 40},
+                        {"startBeat": 1.125, "yStart": 200, "wStart": 20},
+                        {"startBeat": 1.1875, "yStart": 150, "wStart": 40},
+                        {"startBeat": 1.25, "yStart": 100, "wStart": 50},
+                        {"startBeat": 1.3125, "yStart": 50, "wStart": 40},
+                        {"startBeat": 1.375, "yStart": 0, "wStart": 20},
+                        {"startBeat": 1.4375, "yStart": -50, "wStart": 40},
+                        {"startBeat": 1.5, "yStart": -100, "wStart": 50},
+                        {"startBeat": 1.5625, "yStart": -150, "wStart": 40},
+                        {"startBeat": 1.625, "yStart": -200, "wStart": 20},
+                        {"startBeat": 1.6875, "yStart": -250, "wStart": 40},
+                        {"startBeat": 1.75, "yStart": -300, "wStart": 50},
+                        {"startBeat": 1.8125, "yStart": -350, "wStart": 40},
+                        {"startBeat": 1.875, "yStart": -400, "wStart": 20},
+                        {"startBeat": 1.9375, "yStart": -450, "wStart": 40}
+                    ],
+                    "tangentLasers1": [
+                        {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 1, "offsetAngleStart": 135},
+                        {"startBeat": 2, "offsetAngleStart": 270},
+                        {"startBeat": 3, "offsetAngleStart": 45}
+                    ],
+                    "tangentLasers2": [
+                        {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 180, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 1, "offsetAngleStart": 315},
+                        {"startBeat": 2, "offsetAngleStart": 90},
+                        {"startBeat": 3, "offsetAngleStart": 225}
                     ]
                 },
                 "attackProgram": [
@@ -2574,10 +2715,27 @@
                     {"sequence": "alternatingScatter", "startBeat": 20},
                     {"sequence": "alternatingScatter", "startBeat": 24},
                     {"sequence": "alternatingScatter", "startBeat": 28},
-                    {"sequence": "helixColumn", "startBeat": 16, "xStart": 100},
-                    {"sequence": "helixColumn", "startBeat": 20, "xStart": -175},
-                    {"sequence": "helixColumn", "startBeat": 24, "xStart": 175},
-                    {"sequence": "helixColumn", "startBeat": 28, "xStart": -100}
+                    {"sequence": "helixColumn", "startBeat": 18, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 22, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 26, "xStart": 175},
+                    {"sequence": "helixColumn", "startBeat": 30, "xStart": -100},
+
+                    {"sequence": "tangentLasers1", "startBeat": 32},
+                    {"sequence": "tangentLasers2", "startBeat": 36},
+                    {"sequence": "tangentLasers1", "startBeat": 40},
+                    {"sequence": "tangentLasers2", "startBeat": 44},
+
+                    {"sequence": "alternatingScatter", "startBeat": 48},
+                    {"sequence": "alternatingScatter", "startBeat": 52},
+                    {"sequence": "alternatingScatter", "startBeat": 56},
+                    {"sequence": "alternatingScatter", "startBeat": 60},
+                    {"sequence": "helixColumn", "startBeat": 50, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 54, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 58, "xStart": 175},
+                    {"sequence": "helixColumn", "startBeat": 62, "xStart": -100},
+                    {"sequence": "tangentLasers1", "startBeat": 48},
+                    {"sequence": "tangentLasers2", "startBeat": 52},
+                    {"sequence": "tangentLasers1", "startBeat": 56}
                 ]
             },
             {
