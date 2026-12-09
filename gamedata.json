@@ -2585,13 +2585,32 @@
                         {"timeBeat": 61, "y": 2440, "bdSize": 0},
 
                         {"timeBeat": 64, "y": 2560},
-                        {"timeBeat": 68, "x": -320, "capsuleW": 300, "capsuleH": 300, "bdSize": 85},
-                        {"timeBeat": 124, "x": -4800},
+                        {"timeBeat": 68, "x": -160, "y": 2720, "capsuleW": 300, "capsuleH": 300, "bdSize": 85},
+                        {"timeBeat": 72, "x": -320, "y": 2880},
+                        {"timeBeat": 80, "x": -640, "y": 2560},
+                        {"timeBeat": 88, "x": -960, "y": 2880},
+                        {"timeBeat": 96, "x": -1280, "y": 2560},
+                        {"timeBeat": 104, "x": -1600, "y": 2880},
+                        {"timeBeat": 112, "x": -1920, "y": 2560},
+                        {"timeBeat": 120, "x": -2240, "y": 2880},
+                        {"timeBeat": 124, "x": -2400, "y": 2720},
 
-                        {"timeBeat": 128, "x": -5120, "capsuleW": 400, "capsuleH": 400},
+                        {"timeBeat": 128, "x": -2560, "y": 2560, "capsuleW": 400, "capsuleH": 400},
+
                         {"timeBeat": 160, "y": 1280},
+                        {"timeBeat": 164, "x": -2400, "y": 1120},
+                        {"timeBeat": 168, "x": -2560, "y": 960},
+                        {"timeBeat": 172, "x": -2400, "y": 800},
+                        {"timeBeat": 176, "x": -2560, "y": 640},
+                        {"timeBeat": 180, "x": -2400, "y": 480},
+                        {"timeBeat": 184, "x": -2560, "y": 320},
+                        {"timeBeat": 188, "x": -2400, "y": 160},
 
-                        {"timeBeat": 256}
+                        {"timeBeat": 192, "x": -2560, "y": 0},
+                        
+                        {"timeBeat": 224, "x": -3840},
+
+                        {"timeBeat": 256, "y": 1280}
                     ],
                 "attackSequences": {
                     "boss": [
@@ -2742,7 +2761,27 @@
                         {"startBeat": 146, "yStart": -300, "yMove": 600},
                         {"startBeat": 150, "yStart": 300, "yMove": -600},
                         {"startBeat": 154, "yStart": -300, "yMove": 600},
-                        {"startBeat": 158, "yStart": 300, "yMove": -600}
+                        {"startBeat": 158, "yStart": 300, "yMove": -600},
+
+                        {"startBeat": 162, "yStart": -300, "yMove": 600},
+                        {"startBeat": 166, "yStart": 300, "yMove": -600},
+                        {"startBeat": 170, "yStart": -300, "yMove": 600},
+                        {"startBeat": 174, "yStart": 300, "yMove": -600},
+                        {"startBeat": 178, "yStart": -300, "yMove": 600},
+                        {"startBeat": 182, "yStart": 300, "yMove": -600},
+                        {"startBeat": 186, "yStart": -300, "yMove": 600},
+                        {"startBeat": 190, "yStart": 300, "yMove": -600},
+
+                        {"startBeat": 194, "yStart": -300, "yMove": 600},
+                        {"startBeat": 198, "yStart": 300, "yMove": -600},
+                        {"startBeat": 202, "yStart": -300, "yMove": 600},
+                        {"startBeat": 206, "yStart": 300, "yMove": -600},
+                        {"startBeat": 210, "yStart": -300, "yMove": 600},
+                        {"startBeat": 214, "yStart": 300, "yMove": -600},
+                        {"startBeat": 218, "yStart": -300, "yMove": 600},
+                        {"startBeat": 222, "moveBeats": 2, "yStart": 300, "yMove": -300},
+
+                        {"startBeat": 224, "moveBeats": 32, "yStart": 0, "yMove": 0}
                     ],
                     "alternatingScatterA": [
                         {"startBeat": 0, "moveBeats": 2, "warnBeats": 0, "fadeBeats": 2, "color": {"s": 90, "b": 90}, "shape": "diamond", "withCapsule": "start", "xStart": 0, "yStart": 0, "wStart": 30, "hStart": 15, "angleStart": 0, "offsetXStart": 50, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 200, "offsetAngleMove": 0},
@@ -2814,17 +2853,45 @@
                         {"startBeat": 1.875, "yStart": -400, "wStart": 20},
                         {"startBeat": 1.9375, "yStart": -450, "wStart": 40}
                     ],
-                    "tangentLasers1": [
+                    "tangentLasersA0": [
+                        {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 1, "offsetAngleStart": 135},
+                        {"startBeat": 2, "offsetAngleStart": 270},
+                        {"startBeat": 3, "offsetAngleStart": 45},
+                        {"startBeat": 4, "offsetAngleStart": 180},
+                        {"startBeat": 5, "offsetAngleStart": 315},
+                        {"startBeat": 6, "offsetAngleStart": 90},
+                        {"startBeat": 7, "offsetAngleStart": 225}
+                    ],
+                    "tangentLasersA1": [
                         {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
                         {"startBeat": 1, "offsetAngleStart": 135},
                         {"startBeat": 2, "offsetAngleStart": 270},
                         {"startBeat": 3, "offsetAngleStart": 45}
                     ],
-                    "tangentLasers2": [
-                        {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 180, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
-                        {"startBeat": 1, "offsetAngleStart": 315},
-                        {"startBeat": 2, "offsetAngleStart": 90},
-                        {"startBeat": 3, "offsetAngleStart": 225}
+                    "tangentLasersA2": [
+                        {"startBeat": 0, "moveBeats": 0.5, "warnBeats": 2, "fadeBeats": 0.5, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 1, "offsetAngleStart": 135},
+                        {"startBeat": 2, "offsetAngleStart": 270},
+                        {"startBeat": 3, "offsetAngleStart": 45},
+                        {"startBeat": 4, "offsetAngleStart": 180},
+                        {"startBeat": 5, "offsetAngleStart": 315}
+                    ],
+                    "tangentLasersB0": [
+                        {"startBeat": 0, "moveBeats": 0.25, "warnBeats": 2, "fadeBeats": 0.25, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 0.5, "offsetAngleStart": 135},
+                        {"startBeat": 1, "offsetAngleStart": 270},
+                        {"startBeat": 1.5, "offsetAngleStart": 45},
+                        {"startBeat": 2, "offsetAngleStart": 180},
+                        {"startBeat": 2.5, "offsetAngleStart": 315},
+                        {"startBeat": 3, "offsetAngleStart": 90},
+                        {"startBeat": 3.5, "offsetAngleStart": 225}
+                    ],
+                    "tangentLasersB1": [
+                        {"startBeat": 0, "moveBeats": 0.25, "warnBeats": 2, "fadeBeats": 0.25, "color": {"s": 90, "b": 90}, "shape": "square", "withCapsule": "move", "xStart": 0, "yStart": 0, "wStart": 10, "hStart": 1200, "angleStart": 0, "offsetXStart": 200, "offsetAngleStart": 0, "xMove": 0, "yMove": 0, "wMove": 0, "hMove": 0, "angleMove": 0, "offsetXMove": 0, "offsetAngleMove": 0},
+                        {"startBeat": 0.5, "offsetAngleStart": 135},
+                        {"startBeat": 1, "offsetAngleStart": 270},
+                        {"startBeat": 1.5, "offsetAngleStart": 45}
                     ]
                 },
                 "attackProgram": [
@@ -2842,35 +2909,73 @@
                     {"sequence": "helixColumn", "startBeat": 26, "xStart": 175},
                     {"sequence": "helixColumn", "startBeat": 30, "xStart": -100},
 
-                    {"sequence": "tangentLasers1", "startBeat": 32},
-                    {"sequence": "tangentLasers2", "startBeat": 36},
-                    {"sequence": "tangentLasers1", "startBeat": 40},
-                    {"sequence": "tangentLasers2", "startBeat": 44},
+                    {"sequence": "tangentLasersA0", "startBeat": 32},
+                    {"sequence": "tangentLasersA0", "startBeat": 40},
 
                     {"sequence": "alternatingScatterA", "startBeat": 48},
                     {"sequence": "alternatingScatterA", "startBeat": 52},
                     {"sequence": "alternatingScatterA", "startBeat": 56},
                     {"sequence": "alternatingScatterA", "startBeat": 60},
+                    {"sequence": "tangentLasersA0", "startBeat": 48},
+                    {"sequence": "tangentLasersA1", "startBeat": 56},
                     {"sequence": "helixColumn", "startBeat": 50, "xStart": 100},
                     {"sequence": "helixColumn", "startBeat": 54, "xStart": -175},
                     {"sequence": "helixColumn", "startBeat": 58, "xStart": 175},
                     {"sequence": "helixColumn", "startBeat": 62, "xStart": -100},
-                    {"sequence": "tangentLasers1", "startBeat": 48},
-                    {"sequence": "tangentLasers2", "startBeat": 52},
-                    {"sequence": "tangentLasers1", "startBeat": 56},
 
-                    {"sequence": "tangentLasers1", "startBeat": 96, "offsetXStart": -50},
-                    {"sequence": "tangentLasers2", "startBeat": 100, "offsetXStart": -50},
-                    {"sequence": "tangentLasers1", "startBeat": 104, "offsetXStart": -50},
-                    {"sequence": "tangentLasers2", "startBeat": 108, "offsetXStart": -50},
-                    {"sequence": "tangentLasers1", "startBeat": 112, "offsetXStart": -50},
-                    {"sequence": "tangentLasers2", "startBeat": 116, "offsetXStart": -50},
-                    {"sequence": "tangentLasers1", "startBeat": 120, "offsetXStart": -50},
+                    {"sequence": "tangentLasersA0", "startBeat": 96, "offsetXStart": -50},
+                    {"sequence": "tangentLasersA0", "startBeat": 104, "offsetXStart": -50},
+                    {"sequence": "tangentLasersA0", "startBeat": 112, "offsetXStart": -50},
+                    {"sequence": "tangentLasersA2", "startBeat": 120, "offsetXStart": -50},
 
                     {"sequence": "alternatingScatterB", "startBeat": 128},
                     {"sequence": "alternatingScatterB", "startBeat": 136},
                     {"sequence": "alternatingScatterB", "startBeat": 144},
-                    {"sequence": "alternatingScatterB", "startBeat": 152}
+                    {"sequence": "alternatingScatterB", "startBeat": 152},
+                    {"sequence": "helixColumn", "startBeat": 146, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 150, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 154, "xStart": 175},
+
+                    {"sequence": "alternatingScatterB", "startBeat": 160},
+                    {"sequence": "alternatingScatterB", "startBeat": 168},
+                    {"sequence": "alternatingScatterB", "startBeat": 176},
+                    {"sequence": "alternatingScatterB", "startBeat": 184},
+                    {"sequence": "tangentLasersA0", "startBeat": 160},
+                    {"sequence": "tangentLasersA0", "startBeat": 168},
+                    {"sequence": "tangentLasersA0", "startBeat": 176},
+                    {"sequence": "tangentLasersA0", "startBeat": 184},
+
+                    {"sequence": "alternatingScatterB", "startBeat": 192},
+                    {"sequence": "alternatingScatterB", "startBeat": 200},
+                    {"sequence": "alternatingScatterB", "startBeat": 208},
+                    {"sequence": "alternatingScatterB", "startBeat": 216},
+                    {"sequence": "tangentLasersB0", "startBeat": 192},
+                    {"sequence": "tangentLasersB0", "startBeat": 196},
+                    {"sequence": "tangentLasersB0", "startBeat": 200},
+                    {"sequence": "tangentLasersB0", "startBeat": 204},
+                    {"sequence": "tangentLasersB0", "startBeat": 208},
+                    {"sequence": "tangentLasersB0", "startBeat": 212},
+                    {"sequence": "tangentLasersB0", "startBeat": 216},
+                    {"sequence": "helixColumn", "startBeat": 194, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 198, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 202, "xStart": 175},
+                    {"sequence": "helixColumn", "startBeat": 206, "xStart": -100},
+                    {"sequence": "helixColumn", "startBeat": 210, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 214, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 218, "xStart": 175},
+
+                    {"sequence": "tangentLasersB0", "startBeat": 224},
+                    {"sequence": "tangentLasersB0", "startBeat": 228},
+                    {"sequence": "tangentLasersB0", "startBeat": 232},
+                    {"sequence": "tangentLasersB1", "startBeat": 236},
+                    {"sequence": "tangentLasersB0", "startBeat": 240},
+                    {"sequence": "tangentLasersB0", "startBeat": 244},
+                    {"sequence": "tangentLasersB0", "startBeat": 248},
+                    {"sequence": "tangentLasersB1", "startBeat": 252},
+                    {"sequence": "helixColumn", "startBeat": 242, "xStart": 100},
+                    {"sequence": "helixColumn", "startBeat": 246, "xStart": -175},
+                    {"sequence": "helixColumn", "startBeat": 250, "xStart": 175},
+                    {"sequence": "helixColumn", "startBeat": 254, "xStart": -100}
                 ]
             },
             {
